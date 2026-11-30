@@ -1,2 +1,5 @@
-La vida de Brian
+<<<<<<< HEAD
 Monty Python and the Holy Grail
+=======
+Pel·lícula que s'ha afegit al repositori remot
+>>>>>>> origin/main
