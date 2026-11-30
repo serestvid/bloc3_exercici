@@ -1,5 +1,4 @@
-<<<<<<< HEAD
+La vida de Brian
+Smile	
 Monty Python and the Holy Grail
-=======
-Pel·lícula que s'ha afegit al repositori remot
->>>>>>> origin/main
+El sentido de la vida
